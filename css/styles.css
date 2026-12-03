@@ -1513,11 +1513,12 @@ tr.highlight-row {
 }
 
 .sponsor-card-dark .sponsor-card-logo {
-  background: #0a1410;
+  background: #ffffff;
 }
 
 .sponsor-card-dark .sponsor-card-logo img {
-  max-height: 76px;
+  max-height: 88px;
+  max-width: 100%;
 }
 
 .sponsor-home-row {
@@ -1650,13 +1651,12 @@ tr.highlight-row {
 }
 
 .footer-sponsor-dark a {
-  background: #0a1410;
-  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: #ffffff;
 }
 
 .footer-sponsor-dark img {
   max-height: 36px;
-  max-width: 160px;
+  max-width: 220px;
 }
 
 @media (max-width: 639px) {
