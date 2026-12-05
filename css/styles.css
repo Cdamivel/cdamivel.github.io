@@ -912,6 +912,32 @@ tr.highlight-row {
   border-top: 4px solid var(--sport-green);
 }
 
+.squad-photo,
+.squad-photo-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius-sm);
+  background: var(--sport-dark);
+}
+
+.squad-photo {
+  object-fit: cover;
+  object-position: center 18%;
+  display: block;
+}
+
+.squad-photo-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--sport-gold);
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+}
+
 .player-top {
   display: flex;
   align-items: center;
