@@ -188,7 +188,12 @@
   <script>
     // Partidos históricos: añade aquí cada partido con su enlace de YouTube.
     // Ejemplo: { titulo: "Final SuperLiga 2026", fecha: "2026", youtube: "https://www.youtube.com/watch?v=XXXX", descripcion: "..." }
-    const PARTIDOS_HISTORICOS = [];
+    const PARTIDOS_HISTORICOS = [
+      { titulo: "Amivel Reyes Gutiérrez – Reggio Calabria", fecha: "Final EuroCup 3 · Yalova 2025", youtube: "https://www.youtube.com/live/3ZiK8KxsS9k", descripcion: "La final de la EuroCup 3 de Yalova 2025, con Amivel proclamándose campeón de Europa." },
+      { titulo: "Beşiktaş – Amivel Reyes Gutiérrez", fecha: "Final EuroCup 3 · Estambul 2026 · Subcampeones", youtube: "https://www.youtube.com/live/84EzqK1iwiE", descripcion: "Final de la EuroCup 3 de Estambul 2026, con el subcampeonato europeo del Amivel Reyes Gutiérrez." },
+      { titulo: "Amiab Albacete – Amivel Reyes Gutiérrez", fecha: "Final Four SuperLiga Fundación ONCE 2025-2026", youtube: "https://www.youtube.com/live/-hRWDQ8izas", descripcion: "Semifinal de la Final Four de la SuperLiga Fundación ONCE 2025-2026 ante el Amiab Albacete." },
+      { titulo: "Amivel Reyes Gutiérrez – Econy Gran Canaria", fecha: "Lucha por el bronce · Copa del Rey 2026", youtube: "https://www.youtube.com/live/CQ3yQ3KXL3Q", descripcion: "Partido por el bronce de la Copa del Rey 2026 ante el Econy Gran Canaria." }
+    ];
 
     function youtubeId(url) {
       const m = String(url).match(/(?:youtube\.com\/(?:watch\?v=|live\/|embed\/)|youtu\.be\/)([\w-]{6,})/);
