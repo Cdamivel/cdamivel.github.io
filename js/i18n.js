@@ -287,7 +287,7 @@
 
     /* Partidos históricos */
     "Los partidos más importantes del Amivel Reyes Gutiérrez en los últimos años, para revivirlos en nuestra televisión.": "The most important Amivel Reyes Gutiérrez games of recent years, to relive on our TV.",
-    "Muy pronto, aquí podrás ver los grandes partidos del equipo.": "Very soon, you will be able to watch the team's great games here.",
+    "Elige un partido de abajo y míralo aquí.": "Pick a game below and watch it here.",
     "Elige un partido": "Choose a game",
     "Pulsa en un partido y se reproducirá en la televisión de arriba.": "Tap a game and it will play on the TV above.",
     "Próximamente:": "Coming soon:",
