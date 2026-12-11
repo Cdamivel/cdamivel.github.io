@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20261211c">
+  <link rel="stylesheet" href="css/styles.css?v=20261211d">
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
@@ -399,8 +399,14 @@
   </main>
     <div class="visits-counter">
       <span class="visits-label">Visitas</span>
-      <img src="https://visitor-badge.laobi.icu/badge?page_id=cdamivel.github.io&left_text=&left_color=%230b1c14&right_color=%23f5b700" alt="Contador de visitas" loading="lazy">
+      <span class="visits-number" id="visits-number">…</span>
     </div>
+    <script>
+      fetch('https://cdamivel.goatcounter.com/counter/TOTAL.json')
+        .then(function (r) { return r.json(); })
+        .then(function (d) { document.getElementById('visits-number').textContent = d.count; })
+        .catch(function () {});
+    </script>
 
   <footer class="site-footer">
     <div class="container">
