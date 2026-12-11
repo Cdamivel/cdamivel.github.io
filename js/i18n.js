@@ -476,7 +476,8 @@
     if (en === null) return;
     var lead = original.match(/^\s*/)[0];
     var tail = original.match(/\s*$/)[0];
-    node.nodeValue = lead + en + tail;
+    var next = lead + en + tail;
+    if (node.nodeValue !== next) node.nodeValue = next;
   }
 
   function translateAttrs(el) {
@@ -490,7 +491,7 @@
         return;
       }
       var en = translateString(stored[attr].replace(/\s+/g, " ").trim());
-      if (en !== null) el.setAttribute(attr, en);
+      if (en !== null && el.getAttribute(attr) !== en) el.setAttribute(attr, en);
     });
     if (el.tagName === "META" && (el.getAttribute("name") === "description" ||
         el.getAttribute("property") === "og:title" || el.getAttribute("property") === "og:description")) {
