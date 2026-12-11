@@ -1922,3 +1922,8 @@ a.sponsor-card-logo:hover {
 .lang-btn{display:inline-flex;align-items:center;gap:.3rem}
 .lang-flag{font-size:1rem;line-height:1}
 @media (max-width:639px){.lang-flag{font-size:.9rem}.lang-btn{gap:.2rem;padding:.3rem .38rem}}
+.top-strip-inner{flex-wrap:nowrap;gap:.4rem .8rem}
+.top-strip{font-size:.74rem}
+.top-strip-inner>span{white-space:nowrap}
+@media (max-width:1100px){.top-strip{font-size:.68rem}}
+@media (max-width:900px){.top-strip-inner{flex-wrap:wrap}.top-strip-inner>span{white-space:normal}.top-strip{font-size:.74rem}}
