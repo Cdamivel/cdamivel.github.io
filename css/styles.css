@@ -1882,3 +1882,6 @@ a.sponsor-card-logo:hover {
 .tv-iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .tv-stand{width:220px;height:14px;background:#101418;border-radius:0 0 14px 14px;margin:0 auto}
 .historico-card button{margin-top:.75rem}
+.tv-mini{margin:.85rem 0 .25rem}
+.tv-frame-mini{padding:8px;border-radius:14px;box-shadow:0 10px 28px rgba(0,0,0,.35),inset 0 0 0 2px #2a323b}
+.tv-frame-mini .tv-screen{border-radius:7px}
