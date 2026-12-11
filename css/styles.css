@@ -1936,3 +1936,9 @@ a.sponsor-card-logo:hover {
 .ig-link{padding:0 .9rem;color:var(--sport-gold,#b8860b);font-weight:700;font-size:.9rem}
 @media (max-width:900px){.ig-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){.ig-grid{grid-template-columns:1fr 1fr;gap:.6rem}.ig-text{font-size:.88rem}}
+.ig-grid{grid-template-columns:repeat(6,1fr);gap:.6rem}
+.ig-card{padding:.45rem}
+.ig-card .ig-date{font-size:.68rem}
+.ig-card .ig-text{font-size:.72rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ig-card .ig-link{font-size:.7rem}
+@media (max-width:900px){.ig-grid{grid-template-columns:repeat(3,1fr)}}
