@@ -6,6 +6,9 @@
   "use strict";
 
   var DICT = {
+    "En Instagram": "On Instagram",
+    "Ver en Instagram": "View on Instagram",
+    "Lo último de": "The latest from",
     /* Cabecera, menú y pie */
     "Saltar al contenido principal": "Skip to main content",
     "· Equipo oficial:": "· Official team:",

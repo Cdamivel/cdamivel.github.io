@@ -1927,3 +1927,12 @@ a.sponsor-card-logo:hover {
 .top-strip-inner>span{white-space:nowrap}
 @media (max-width:1100px){.top-strip{font-size:.68rem}}
 @media (max-width:900px){.top-strip-inner{flex-wrap:wrap}.top-strip-inner>span{white-space:normal}.top-strip{font-size:.74rem}}
+
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.ig-card{display:flex;flex-direction:column;gap:.35rem;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:14px;overflow:hidden;padding-bottom:.8rem;color:inherit;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.ig-card img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.ig-date{padding:0 .9rem;font-size:.8rem;opacity:.65}
+.ig-text{padding:0 .9rem;font-weight:600;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ig-link{padding:0 .9rem;color:var(--sport-gold,#b8860b);font-weight:700;font-size:.9rem}
+@media (max-width:900px){.ig-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.ig-grid{grid-template-columns:1fr 1fr;gap:.6rem}.ig-text{font-size:.88rem}}
