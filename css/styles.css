@@ -1891,3 +1891,30 @@ a.sponsor-card-logo:hover {
 .visits-label{display:block;color:#f5b700;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.55rem}
 .visits-counter img{height:34px;width:auto}
 .visits-number{display:block;color:#f5b700;font-size:2.2rem;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+
+/* Selector de idioma ES | EN */
+.lang-switch{display:inline-flex;flex:0 0 auto;border:1.5px solid rgba(255,255,255,.25);border-radius:999px;overflow:hidden;background:var(--sport-dark-3)}
+.lang-btn{appearance:none;border:0;background:transparent;color:#e4ede8;font:inherit;font-size:.78rem;font-weight:800;letter-spacing:.04em;padding:.34rem .55rem;cursor:pointer;line-height:1}
+.lang-btn.is-active{background:var(--sport-gold);color:var(--sport-dark)}
+.lang-btn:focus-visible{outline:3px solid var(--sport-gold);outline-offset:2px}
+@media (max-width:639px){
+  .header-inner{gap:.45rem}
+  .brand{gap:.45rem;min-width:0}
+  .brand-logo{width:38px;height:38px}
+  .brand-name{font-size:1.12rem}
+  .brand-sub{font-size:.64rem;white-space:nowrap}
+  .lang-btn{font-size:.7rem;padding:.3rem .42rem}
+  .nav-toggle{gap:.3rem;padding:.42rem .55rem;font-size:.82rem;flex:0 0 auto}
+}
+@media (max-width:400px){
+  .container{padding:0 .7rem}
+  .brand-logo{width:34px;height:34px}
+  .brand-name{font-size:1rem}
+  .brand-sub{font-size:.58rem}
+  .lang-btn{padding:.28rem .36rem}
+  .nav-toggle{padding:.4rem .45rem}
+}
+@media (min-width:1040px){
+  .header-inner{gap:.55rem}
+  .nav-link{padding:.45rem .48rem;font-size:.82rem}
+}
