@@ -1918,3 +1918,7 @@ a.sponsor-card-logo:hover {
   .header-inner{gap:.55rem}
   .nav-link{padding:.45rem .48rem;font-size:.82rem}
 }
+.lang-switch{margin-left:auto}
+.lang-btn{display:inline-flex;align-items:center;gap:.3rem}
+.lang-flag{font-size:1rem;line-height:1}
+@media (max-width:639px){.lang-flag{font-size:.9rem}.lang-btn{gap:.2rem;padding:.3rem .38rem}}

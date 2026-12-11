@@ -553,14 +553,12 @@
       btn.type = "button";
       btn.className = "lang-btn";
       btn.dataset.lang = code;
-      btn.textContent = code.toUpperCase();
+      btn.innerHTML = '<span class="lang-flag" aria-hidden="true">' + (code === "es" ? "🇪🇸" : "🇬🇧") + '</span>' + code.toUpperCase();
       btn.setAttribute("aria-label", code === "es" ? "Español" : "English");
       btn.addEventListener("click", function () { setLang(code); });
       selector.appendChild(btn);
     });
-    var toggle = inner.querySelector(".nav-toggle");
-    if (toggle) inner.insertBefore(selector, toggle);
-    else inner.appendChild(selector);
+    inner.appendChild(selector); /* esquina derecha de la cabecera */
     updateSelector();
   }
 
