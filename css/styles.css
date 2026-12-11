@@ -1942,3 +1942,6 @@ a.sponsor-card-logo:hover {
 .ig-card .ig-text{font-size:.72rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .ig-card .ig-link{font-size:.7rem}
 @media (max-width:900px){.ig-grid{grid-template-columns:repeat(3,1fr)}}
+.ig-grid{max-width:680px;margin:0 auto}
+.ig-card .ig-text,.ig-card .ig-link{display:none}
+.ig-card{padding:.3rem}
