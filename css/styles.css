@@ -1887,3 +1887,6 @@ a.sponsor-card-logo:hover {
 .tv-frame-mini .tv-screen{border-radius:7px}
 .hero-grid{align-items:start}
 .tv-mini{max-width:320px;margin:.85rem auto .25rem}
+.visits-counter{width:min(300px,90%);margin:1.5rem auto 2rem;background:#0b1c14;border:1px solid rgba(245,183,0,.45);border-top:3px solid #f5b700;border-radius:14px;padding:1rem .5rem .9rem;text-align:center}
+.visits-label{display:block;color:#f5b700;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.55rem}
+.visits-counter img{height:34px;width:auto}
