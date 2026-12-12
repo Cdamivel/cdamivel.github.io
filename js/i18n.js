@@ -158,6 +158,8 @@
     "Nuestras galerías en Flickr": "Our Flickr galleries",
     "Tres cuentas oficiales del club. Cada tarjeta abre la galería completa.": "Three official club accounts. Each card opens the full gallery.",
     "Foto del CD Amivel Reyes Gutiérrez": "Photo of CD Amivel Reyes Gutiérrez",
+    "Foto: CD Ilunion": "Photo: CD Ilunion",
+    "Bill Latham, del CD Ilunion, tirando a canasta ante un jugador del Amivel. Foto: CD Ilunion": "Bill Latham of CD Ilunion shooting over an Amivel player. Photo: CD Ilunion",
     "Ver todas las fotos en Flickr": "See all the photos on Flickr",
     "Una selección de las mejores fotos": "A selection of the best photos",
     "Pulsa una foto para verla más grande. El archivo completo está en Flickr.": "Tap a photo to see it larger. The full archive is on Flickr.",
