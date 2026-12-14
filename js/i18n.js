@@ -230,6 +230,8 @@
     "Actualidad del primer equipo en la SuperLiga Fundación ONCE 2026-27 y reconocimientos al club.": "First-team news from the 2026-27 SuperLiga Fundación ONCE and awards for the club.",
     "Todas las noticias": "All the news",
     "Leer más →": "Read more →",
+    "Volver a noticias": "Back to news",
+    "Ilunion mandó en el primer cuarto y llegó a ponerse 12-4, aunque Amivel reaccionó con un parcial de 7-0 hasta el 12-11 antes de que los locales cerraran el periodo con un 5-0 (17-11).": "Ilunion controlled the first quarter and moved 12-4 ahead, although Amivel reacted with a 7-0 run to make it 12-11 before the hosts closed the period with a 5-0 run (17-11).",
     "Clasificación Grupo A · Tras 6 jornadas": "Group A standings · After 6 rounds",
     "Los cinco primeros del Grupo A acceden directamente al Grupo Oro por el título de la SuperLiga Fundación ONCE 2026-27.": "The top five in Group A go straight into the Gold Group to compete for the 2026-27 SuperLiga Fundación ONCE title.",
     "Calendario completo": "Full schedule",

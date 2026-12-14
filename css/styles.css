@@ -807,6 +807,16 @@ h1, h2, .display-font {
   transform: scale(1.04);
 }
 
+.news-single {
+  max-width: 38rem;
+  margin-inline: auto;
+}
+
+.news-back {
+  margin: 0 0 1.1rem;
+  font-weight: 700;
+}
+
 /* Avisos / Marcadores de datos pendientes */
 .pending-note {
   background: var(--pending-bg);
