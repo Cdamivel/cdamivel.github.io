@@ -807,16 +807,6 @@ h1, h2, .display-font {
   transform: scale(1.04);
 }
 
-.news-single {
-  max-width: 38rem;
-  margin-inline: auto;
-}
-
-.news-back {
-  margin: 0 0 1.1rem;
-  font-weight: 700;
-}
-
 /* Avisos / Marcadores de datos pendientes */
 .pending-note {
   background: var(--pending-bg);
@@ -1962,3 +1952,13 @@ a.sponsor-card-logo:hover {
 .ig-grid{max-width:680px;margin:0 auto}
 .ig-card .ig-text,.ig-card .ig-link{display:none}
 .ig-card{padding:.3rem}
+
+/* Noticias: tarjeta corta (80 palabras) y detalle extenso al pinchar */
+.news-title-link { color: inherit; text-decoration: none; }
+.news-title-link:hover { text-decoration: underline; }
+.news-card-media a { display: block; height: 100%; }
+.news-back { display: inline-block; margin-top: 1rem; font-weight: 700; }
+.news-back[hidden], .news-full[hidden] { display: none; }
+article.card.is-news-detail { grid-column: 1 / -1; max-width: 860px; width: 100%; margin: 0 auto; }
+article.card.is-news-detail:hover { transform: none; }
+article.card.is-news-detail .news-card-media { aspect-ratio: 16 / 8; }

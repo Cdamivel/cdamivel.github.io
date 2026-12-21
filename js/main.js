@@ -29,6 +29,35 @@
     });
   }
 
+
+  // Detalle de noticia: al pinchar una tarjeta se entra en la noticia extensa
+  var detailCards = document.querySelectorAll("[data-news-detail]");
+  if (detailCards.length) {
+    var filterBar = document.querySelector(".filter-bar");
+    function applyNewsDetail() {
+      var id = window.location.hash.replace("#", "");
+      var target = null;
+      detailCards.forEach(function (c) { if (c.id === id) target = c; });
+      newsCards.forEach(function (card) {
+        var isTarget = card === target;
+        card.classList.toggle("is-news-detail", isTarget);
+        card.style.display = (!target || isTarget) ? "" : "none";
+        var full = card.querySelector(".news-full");
+        var summary = card.querySelector(".news-summary");
+        var readMore = card.querySelector(".news-read-more");
+        var back = card.querySelector(".news-back");
+        if (full) full.hidden = !isTarget;
+        if (summary) summary.hidden = isTarget;
+        if (readMore) readMore.hidden = isTarget;
+        if (back) back.hidden = !isTarget;
+      });
+      if (filterBar) filterBar.style.display = target ? "none" : "";
+      if (target) window.scrollTo(0, 0);
+    }
+    window.addEventListener("hashchange", applyNewsDetail);
+    applyNewsDetail();
+  }
+
   // Lightbox accesible (galeria.html)
   var lightbox = document.getElementById("gallery-lightbox");
   if (lightbox) {

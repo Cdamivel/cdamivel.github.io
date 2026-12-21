@@ -231,6 +231,8 @@
     "Actualidad del primer equipo en la SuperLiga Fundación ONCE 2026-27 y reconocimientos al club.": "First-team news from the 2026-27 SuperLiga Fundación ONCE and awards for the club.",
     "Todas las noticias": "All the news",
     "Leer más →": "Read more →",
+    "← Volver a Noticias": "← Back to News",
+    "Salvador Sandoval, del CD Amivel Reyes Gutiérrez, con el balón durante un partido": "Salvador Sandoval, of CD Amivel Reyes Gutiérrez, with the ball during a game",
     "Clasificación Grupo A · Tras 6 jornadas": "Group A standings · After 6 rounds",
     "Los cinco primeros del Grupo A acceden directamente al Grupo Oro por el título de la SuperLiga Fundación ONCE 2026-27.": "The top five in Group A go straight into the Gold Group to compete for the 2026-27 SuperLiga Fundación ONCE title.",
     "Calendario completo": "Full schedule",
