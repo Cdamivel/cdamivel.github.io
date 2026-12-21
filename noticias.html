@@ -27,8 +27,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20261221e">
-  <script src="js/i18n.js?v=20261221e"></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261221f">
+  <script src="js/i18n.js?v=20261221f"></script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
@@ -112,18 +112,23 @@
             <a class="news-read-more" href="#noticia-grupo-oro-amiab">Leer más →</a>
             <a class="news-back" href="noticias.html" hidden>← Volver a Noticias</a>
           </article>
-          <article class="card card-accent-green reveal" id="noticia-cronica-ilunion" data-category="superliga">
+          <article class="card card-accent-green reveal" data-news-detail id="noticia-cronica-ilunion" data-category="superliga">
             <div class="news-card-media">
-              <img src="assets/noticias/ilunion-amivel-2026-12-12.svg" alt="Bill Latham, del CD Ilunion, tirando a canasta ante un jugador del Amivel. Foto: CD Ilunion" width="1024" height="786" loading="lazy">
+              <a href="#noticia-cronica-ilunion" aria-label="Leer la noticia completa"><img src="assets/noticias/ilunion-amivel-2026-12-12.svg" alt="Bill Latham, del CD Ilunion, tirando a canasta ante un jugador del Amivel. Foto: CD Ilunion" width="1024" height="786" loading="lazy"></a>
             </div>
             <p class="photo-credit">Foto: CD Ilunion</p>
             <div class="card-meta">SuperLiga · 12 de diciembre de 2026</div>
-            <h3>Amivel cae en Madrid ante Ilunion (71-65)</h3>
+            <h3><a class="news-title-link" href="#noticia-cronica-ilunion">Amivel cae en Madrid ante Ilunion (71-65)</a></h3>
+            <p class="news-summary">El Amivel Reyes Gutiérrez perdió este sábado en el Pabellón Canal Isabel II ante el CD Ilunion (71-65) en el duelo directo por la segunda plaza del Grupo A de la SuperLiga Fundación ONCE. Los veleños llegaron por delante al descanso (32-35) y al último cuarto (48-51), pero Ilunion volteó el partido con un parcial final de 23-14. Ezequiel Jaime firmó un triple-doble y Carlos Martínez anotó 23 puntos. Amivel cierra tercero la primera fase y jugará el Grupo Oro.</p>
+            <div class="news-full" hidden>
             <p>El Amivel Reyes Gutiérrez perdió este sábado en el Pabellón Canal Isabel II ante el CD Ilunion (71-65) en el duelo directo por la segunda plaza del Grupo A de la SuperLiga Fundación ONCE.</p>
             <p>Ilunion mandó en el primer cuarto y llegó a ponerse 12-4, aunque Amivel reaccionó con un parcial de 7-0 hasta el 12-11 antes de que los locales cerraran el periodo con un 5-0 (17-11). En el segundo, el conjunto veleño remontó con un 15-24: tras ir 32-29 abajo a 1:59 del descanso, firmó un 0-6 final con canastas de Julio Vilas, Ezequiel Jaime y Salvador Sandoval para marcharse por delante al intermedio (32-35). Jaime y Carlos Martínez, con ocho puntos cada uno en ese cuarto, impulsaron la reacción visitante.</p>
             <p>El tercer periodo mantuvo la igualdad y el marcador favorable a Amivel, con un parcial de 16-16 que dejó el 48-51 a falta de los últimos diez minutos. En el cuarto final, Ilunion impuso su acierto con un 23-14 y volteó el partido hasta el 71-65 definitivo. En el arranque local habían destacado Bill Latham, con seis puntos en el primer cuarto, y Oscar Knight, con cinco.</p>
             <p>En el apartado individual, Ezequiel Jaime firmó un triple-doble (11 puntos, 14 rebotes y 12 asistencias) y Carlos Martínez fue el máximo anotador del partido, con 23 puntos.</p>
             <p>Con este resultado, Amivel cierra la primera fase con cinco victorias y dos derrotas, mientras que Ilunion se queda con la segunda plaza del Grupo A. El equipo veleño afrontará ahora la segunda fase en el Grupo Oro por el título de la SuperLiga Fundación ONCE.</p>
+            </div>
+            <a class="news-read-more" href="#noticia-cronica-ilunion">Leer más →</a>
+            <a class="news-back" href="noticias.html" hidden>← Volver a Noticias</a>
           </article>
           <article class="card card-accent-green reveal" data-news-detail id="noticia-borba-previa-ilunion" data-category="superliga">
             <div class="news-card-media">
@@ -333,7 +338,7 @@
       </div>
     </div>
   </footer>
-  <script src="js/main.js?v=20261221e" defer></script>
+  <script src="js/main.js?v=20261221f" defer></script>
   <script data-goatcounter="https://cdamivel.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
