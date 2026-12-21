@@ -657,6 +657,12 @@ h1, h2, .display-font {
   margin-bottom: 1.65rem;
 }
 
+/* Cuando una sección continúa dentro del mismo bloque (p. ej. las tablas
+   del calendario), el siguiente encabezado necesita aire sobre él. */
+.section .container > * + .section-header {
+  margin-top: 3.5rem;
+}
+
 .section-title {
   margin: 0;
   font-size: clamp(1.6rem, 3vw, 2.2rem);
